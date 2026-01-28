@@ -1,0 +1,18 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <EditText android:id="@+id/edtName" android:hint="نام" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/edtSurname" android:hint="نام خانوادگی" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/edtPassword" android:hint="رمز عبور" android:inputType="textPassword" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <Button android:id="@+id/btnSave" android:text="ذخیره" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnLocation" android:text="مکان من" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <TextView android:id="@+id/txtLocation" android:text="موقعیت مکانی" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <TextView android:id="@+id/txtUsers" android:text="لیست کاربران" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>
